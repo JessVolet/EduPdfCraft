@@ -1,28 +1,11 @@
-# EduPdfCraft
+# EduPdfCraft — archived
 
-A web based editor for assembling technical and academic documents from reusable components and exporting them as PDF.
+This repository was consolidated into [JessVolet/pdf-tools](https://github.com/JessVolet/pdf-tools), under [apps/edu-pdf-craft](https://github.com/JessVolet/pdf-tools/tree/main/apps/edu-pdf-craft). The consolidated repository is the current reference.
 
-> The screenshots and feature descriptions below should be checked against the current application before release. This README intentionally avoids promising export fidelity beyond what has been verified.
+The original README is preserved in [README.legacy.md](README.legacy.md). Source history remains available in this repository and was also connected to the monorepo history.
 
-## Run locally
+## Español
 
-Requirements: Node.js and npm.
+Este repositorio se consolidó en [JessVolet/pdf-tools](https://github.com/JessVolet/pdf-tools), dentro de [apps/edu-pdf-craft](https://github.com/JessVolet/pdf-tools/tree/main/apps/edu-pdf-craft). El monorepo es la referencia actual.
 
-```bash
-npm install
-npm run dev
-```
-
-Vite prints the local development URL in the terminal.
-
-## What it is for
-
-EduPdfCraft lets you build a document from editable blocks such as headings, text, lists, tables, images, and containers. The editor is organized around document structure, a page canvas, and style/export controls.
-
-## Project status
-
-This repository is an evolving project. Check the source and issue tracker for the current state of each feature. Replace this section with a short demo or real application screenshot when one is available.
-
-## Related project
-
-The [pdfF](https://github.com/JessVolet/pdfF) repository contains a separate visual PDF editor and theme system.
+El README anterior se conserva en [README.legacy.md](README.legacy.md). El historial original permanece aquí y también quedó conectado al historial del monorepo.
